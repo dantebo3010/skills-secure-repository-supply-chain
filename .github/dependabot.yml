@@ -4,3 +4,17 @@ updates:
     directory: "/"
     schedule:
       interval: "monthly"
+  - package-ecosystem: "nuget"
+    directory: "/code/src/AttendeeSite"
+    schedule:
+      interval: "weekly"
+
+
+
+
+
+
+
+
+
+
